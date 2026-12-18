@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en-GB" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>This site: a hardened static portfolio | Immanuel Dare</title>
+<meta name="description" content="A portfolio that loads no third-party code and sends strict security headers.">
+<link rel="canonical" href="https://www.dareimmanuel.online/projects/hardened-portfolio">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Immanuel Dare">
+<meta property="og:title" content="This site: a hardened static portfolio | Immanuel Dare"><meta property="og:description" content="A portfolio that loads no third-party code and sends strict security headers.">
+<meta property="og:url" content="https://www.dareimmanuel.online/projects/hardened-portfolio"><meta property="og:image" content="https://www.dareimmanuel.online/assets/img/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#06080d">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/sora.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<script src="/theme.js"></script>
+<link rel="stylesheet" href="/styles.css">
+<script src="/script.js" defer></script>
+</head>
+<body class="page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+<a class="brand" href="/" aria-label="Immanuel Dare, home"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.5 28 7v9c0 7-5 11.500-12 13.500C9 27.500 4 23 4 16V7z"/><path d="M11 10.500v11M16 10.500v11h1.500a5.500 5.500 0 0 0 0-11z"/></svg><span>Immanuel Dare</span></a>
+<nav class="pill glass" aria-label="Main"><span class="beam" aria-hidden="true"></span><a href="/#work">Work</a><a href="/#skills">Skills</a><a href="/#lab">Lab</a><a href="/#about">About</a><a href="/#contact">Contact</a></nav>
+<button class="theme" type="button" aria-label="Switch to light theme"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z"/></svg></button>
+</header>
+<main id="main">
+<article class="case"><header><picture class="bg"><source type="image/avif" srcset="/assets/img/site-640.avif 640w, /assets/img/site-1280.avif 1280w, /assets/img/site-1920.avif 1920w" sizes="100vw"><source type="image/webp" srcset="/assets/img/site-640.webp 640w, /assets/img/site-1280.webp 1280w, /assets/img/site-1920.webp 1920w" sizes="100vw"><img src="/assets/img/site-1280.webp" width="1280" height="800" alt="" fetchpriority="high"></picture><div><a class="back" href="/#work">All projects</a><span class="badge ok">Completed</span><h1>This site: a hardened static portfolio</h1><p>A portfolio that loads no third-party code and sends strict security headers.</p></div></header><div class="cbody"><aside class="glass"><h2>Tools</h2><ul><li><span class="lg"><img src="/assets/logos/html5.svg" width="24" height="24" alt="" decoding="async"></span>HTML</li><li><span class="lg"><img src="/assets/logos/css.svg" width="24" height="24" alt="" decoding="async"></span>CSS</li><li><span class="lg"><img src="/assets/logos/javascript.svg" width="24" height="24" alt="" decoding="async"></span>JavaScript</li><li><span class="lg"><img src="/assets/logos/vercel.svg" width="24" height="24" alt="" decoding="async"></span>Vercel</li></ul></aside><div class="prose"><h2>Problem</h2><p>A security portfolio that leaks data or loads a dozen outside scripts undermines its own argument. I wanted a site that looks cinematic and still has a very small attack surface.</p>
+<h2>Approach</h2><p>I wrote the design brief, covering the visual style, the page structure and the security requirements, and directed an AI assistant to build it. The result is plain HTML, CSS and JavaScript with no framework, no database and no server code.</p>
+<ul><li>A content security policy blocks everything by default, then allows only files from this domain.</li><li>HTTPS is enforced, and the site cannot be embedded in another page.</li><li>Fonts and logos are self-hosted, so visitors make no third-party requests.</li><li>My phone number and home address are kept out of both the page and the downloadable CV.</li></ul>
+<h2>Result</h2><p>You are looking at it. The response headers are listed in the <a href="/#lab">Cyber lab</a> section and can be checked by anyone.</p>
+<h2>What I learned</h2><p>Strict headers are easiest at the start. Once a site depends on inline scripts or outside widgets, the policy has to be loosened to fit them.</p></div></div><a class="next glass" href="/projects/siem-triage-lab"><span>Next project</span><strong>SIEM alert triage lab</strong></a></article>
+</main>
+<footer>
+<div><strong>Immanuel Dare</strong><p>MSc Information Technology with Project Management student in Glasgow.</p></div>
+<ul><li><a href="mailto:dareimmanuel58@gmail.com">Email</a></li><li><a href="https://www.linkedin.com/in/immanuel-dare-1890161a2/" rel="me noopener">LinkedIn</a></li><li><a href="https://github.com/dareimmanuel58-sketch" rel="me noopener">GitHub</a></li><li><a href="/assets/cv/Immanuel_Dare_CV.pdf" download>CV (PDF)</a></li></ul>
+<small>All product names and logos are trademarks of their respective owners. They name tools and do not imply endorsement.</small>
+</footer>
+</body>
+</html>
